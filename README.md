@@ -33,8 +33,7 @@ S3 → Lambda → Textract → DynamoDB
 }
 
 
-ARCHITECHURE:
-
+**ARCHITECHURE**
 +------------+
 | Resume PDF |
 +------------+
